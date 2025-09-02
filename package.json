@@ -19,6 +19,7 @@
     "vite": "^7.1.2"
   },
   "dependencies": {
+    "@parcel/watcher-win32-x64": "^2.5.1",
     "@rollup/rollup-win32-x64-msvc": "^4.50.0",
     "aws-amplify": "^6.15.5"
   }
