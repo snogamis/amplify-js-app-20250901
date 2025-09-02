@@ -9,10 +9,17 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "typescript": "~5.8.3",
+    "@aws-amplify/backend": "^1.16.1",
+    "@aws-amplify/backend-cli": "^1.8.0",
+    "aws-cdk-lib": "^2.204.0",
+    "constructs": "^10.4.2",
+    "esbuild": "^0.25.9",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
     "vite": "^7.1.2"
   },
   "dependencies": {
-    "@rollup/rollup-win32-x64-msvc": "^4.50.0"
+    "@rollup/rollup-win32-x64-msvc": "^4.50.0",
+    "aws-amplify": "^6.15.5"
   }
 }
